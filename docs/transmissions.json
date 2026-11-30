@@ -2,10 +2,10 @@
   "meta": {
     "title": "UVB-76 Transmission Database",
     "description": "Documented UVB-76 voice transmissions (2020-2026)",
-    "total_transmissions": 1331,
+    "total_transmissions": 1332,
     "date_range": {
       "start": "2020-01-02",
-      "end": "2026-11-26"
+      "end": "2026-11-30"
     },
     "sources": [
       "Priyom.org Archive (2020-2024)",
@@ -24380,6 +24380,24 @@
       "type": "single",
       "date": "2026-11-26",
       "time_msk": "12:49",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "92338"
+      ],
+      "words": [
+        "ЗЭКОПАРК"
+      ],
+      "target_blocks": [
+        "6059 2160"
+      ],
+      "type": "single",
+      "date": "2026-11-30",
+      "time_msk": "15:31",
       "notes": ""
     }
   ]
