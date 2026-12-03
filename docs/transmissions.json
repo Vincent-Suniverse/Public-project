@@ -2,10 +2,10 @@
   "meta": {
     "title": "UVB-76 Transmission Database",
     "description": "Documented UVB-76 voice transmissions (2020-2026)",
-    "total_transmissions": 1332,
+    "total_transmissions": 1333,
     "date_range": {
       "start": "2020-01-02",
-      "end": "2026-11-30"
+      "end": "2026-12-03"
     },
     "sources": [
       "Priyom.org Archive (2020-2024)",
@@ -24398,6 +24398,24 @@
       "type": "single",
       "date": "2026-11-30",
       "time_msk": "15:31",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "87198"
+      ],
+      "words": [
+        "НЕТОФТУФ"
+      ],
+      "target_blocks": [
+        "3034 4872"
+      ],
+      "type": "single",
+      "date": "2026-12-03",
+      "time_msk": "10:55",
       "notes": ""
     }
   ]
