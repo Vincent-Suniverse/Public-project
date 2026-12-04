@@ -2,7 +2,7 @@
   "meta": {
     "title": "UVB-76 Transmission Database",
     "description": "Documented UVB-76 voice transmissions (2020-2026)",
-    "total_transmissions": 1333,
+    "total_transmissions": 1334,
     "date_range": {
       "start": "2020-01-02",
       "end": "2026-12-03"
@@ -24416,6 +24416,24 @@
       "type": "single",
       "date": "2026-12-03",
       "time_msk": "10:55",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "94846"
+      ],
+      "words": [
+        "ПТИЧКА"
+      ],
+      "target_blocks": [
+        "0625 4664"
+      ],
+      "type": "single",
+      "date": "2026-12-03",
+      "time_msk": "19:02",
       "notes": ""
     }
   ]
