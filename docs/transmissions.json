@@ -2,7 +2,7 @@
   "meta": {
     "title": "UVB-76 Transmission Database",
     "description": "Documented UVB-76 voice transmissions (2020-2026)",
-    "total_transmissions": 1338,
+    "total_transmissions": 1345,
     "date_range": {
       "start": "2020-01-02",
       "end": "2026-12-09"
@@ -24508,6 +24508,132 @@
       "type": "single",
       "date": "2026-12-09",
       "time_msk": "11:36",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "90800"
+      ],
+      "words": [
+        "НАДБРОВНЫЙ"
+      ],
+      "target_blocks": [
+        "3981 2152"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "12:30",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "71407"
+      ],
+      "words": [
+        "ТУПОУМЬЕ"
+      ],
+      "target_blocks": [
+        "0518 0823"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "12:32",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "80680"
+      ],
+      "words": [
+        "ГАУБИЦА"
+      ],
+      "target_blocks": [
+        "1500 0612"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "12:54",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "99152"
+      ],
+      "words": [
+        "РЮШОМЫС"
+      ],
+      "target_blocks": [
+        "1365 4124"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "13:20",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "78092"
+      ],
+      "words": [
+        "МОТОЛЮФТ"
+      ],
+      "target_blocks": [
+        "7311 0812"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "13:53",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "39079"
+      ],
+      "words": [
+        "СЛАВЯНКА"
+      ],
+      "target_blocks": [
+        "2823 0912"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "14:44",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "41024"
+      ],
+      "words": [
+        "ХОРОМНЫЙ"
+      ],
+      "target_blocks": [
+        "8574 5219"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "15:46",
       "notes": ""
     }
   ]
