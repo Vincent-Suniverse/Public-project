@@ -2,10 +2,10 @@
   "meta": {
     "title": "UVB-76 Transmission Database",
     "description": "Documented UVB-76 voice transmissions (2020-2026)",
-    "total_transmissions": 1334,
+    "total_transmissions": 1338,
     "date_range": {
       "start": "2020-01-02",
-      "end": "2026-12-03"
+      "end": "2026-12-09"
     },
     "sources": [
       "Priyom.org Archive (2020-2024)",
@@ -24434,6 +24434,80 @@
       "type": "single",
       "date": "2026-12-03",
       "time_msk": "19:02",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "26502"
+      ],
+      "words": [
+        "ГРАДАЦИЯ",
+        "ВОЛЬТМЕТР"
+      ],
+      "target_blocks": [
+        "4512 6166",
+        "2655 0911"
+      ],
+      "type": "double",
+      "date": "2026-12-09",
+      "time_msk": "09:07",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "14672"
+      ],
+      "words": [
+        "БЕЗЛОШАДНЫЙ"
+      ],
+      "target_blocks": [
+        "0650 8721"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "10:42",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "35564"
+      ],
+      "words": [
+        "ГУДОКУРТ"
+      ],
+      "target_blocks": [
+        "2245 7547"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "10:56",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "33888"
+      ],
+      "words": [
+        "ДАРИТЕЛЬНЫЙ"
+      ],
+      "target_blocks": [
+        "0156 2411"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "11:36",
       "notes": ""
     }
   ]
