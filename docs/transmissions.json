@@ -2,7 +2,7 @@
   "meta": {
     "title": "UVB-76 Transmission Database",
     "description": "Documented UVB-76 voice transmissions (2020-2026)",
-    "total_transmissions": 1345,
+    "total_transmissions": 1348,
     "date_range": {
       "start": "2020-01-02",
       "end": "2026-12-09"
@@ -24634,6 +24634,62 @@
       "type": "single",
       "date": "2026-12-09",
       "time_msk": "15:46",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "13594"
+      ],
+      "words": [
+        "ГУЖОНУТ",
+        "БЕНИН"
+      ],
+      "target_blocks": [
+        "0010 9189",
+        "5596"
+      ],
+      "type": "double",
+      "date": "2026-12-09",
+      "time_msk": "16:31",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "52452"
+      ],
+      "words": [
+        "ЛОМАНИЕ"
+      ],
+      "target_blocks": [
+        "1359 9966"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "16:34",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "94650"
+      ],
+      "words": [
+        "ПАНКОВЕС"
+      ],
+      "target_blocks": [
+        "0655 8198"
+      ],
+      "type": "single",
+      "date": "2026-12-09",
+      "time_msk": "16:43",
       "notes": ""
     }
   ]
