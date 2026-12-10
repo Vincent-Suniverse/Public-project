@@ -2,10 +2,10 @@
   "meta": {
     "title": "UVB-76 Transmission Database",
     "description": "Documented UVB-76 voice transmissions (2020-2026)",
-    "total_transmissions": 1348,
+    "total_transmissions": 1352,
     "date_range": {
       "start": "2020-01-02",
-      "end": "2026-12-09"
+      "end": "2026-12-10"
     },
     "sources": [
       "Priyom.org Archive (2020-2024)",
@@ -24690,6 +24690,80 @@
       "type": "single",
       "date": "2026-12-09",
       "time_msk": "16:43",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "30247"
+      ],
+      "words": [
+        "ОФИСОПЛОТ",
+        "АРОМАТНОСТЬ"
+      ],
+      "target_blocks": [
+        "7487 7999",
+        "4372 7356"
+      ],
+      "type": "double",
+      "date": "2026-12-10",
+      "time_msk": "12:39",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "10849"
+      ],
+      "words": [
+        "БАКСОМАРТ"
+      ],
+      "target_blocks": [
+        "9434 4997"
+      ],
+      "type": "single",
+      "date": "2026-12-10",
+      "time_msk": "13:49",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "36122"
+      ],
+      "words": [
+        "МЕЛАНХОЛИЯ"
+      ],
+      "target_blocks": [
+        "9838 1865"
+      ],
+      "type": "single",
+      "date": "2026-12-10",
+      "time_msk": "14:37",
+      "notes": ""
+    },
+    {
+      "callsigns": [
+        "НЖТИ"
+      ],
+      "command_blocks": [
+        "41719"
+      ],
+      "words": [
+        "ЗВУКОВНУК"
+      ],
+      "target_blocks": [
+        "3052 9507"
+      ],
+      "type": "single",
+      "date": "2026-12-10",
+      "time_msk": "18:46",
       "notes": ""
     }
   ]
